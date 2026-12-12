@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1600 360" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Full Mathlib with one worker</title>
+<text x="0" y="39" fill="#495f70" font-size="32" font-weight="600" text-anchor="start">Mathlib, one worker</text>
+<text x="0" y="158" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Lean kernel</text>
+<text x="0" y="278" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">con-leche</text>
+<text x="345" y="39" fill="#495f70" font-size="32" font-weight="600" text-anchor="start">Wall time</text>
+<rect x="345" y="120" width="395" height="56" fill="#819bac"/>
+<text x="757" y="159" fill="#102b43" font-size="33" font-weight="600" text-anchor="start">28.9 min</text>
+<rect x="345" y="240" width="146.246" height="56" fill="#006e9b"/>
+<text x="508.246" y="279" fill="#102b43" font-size="33" font-weight="600" text-anchor="start">10.7 min</text>
+<text x="990" y="39" fill="#495f70" font-size="32" font-weight="600" text-anchor="start">Peak memory</text>
+<rect x="990" y="120" width="395" height="56" fill="#819bac"/>
+<text x="1402" y="159" fill="#102b43" font-size="33" font-weight="600" text-anchor="start">11.44 GiB</text>
+<rect x="990" y="240" width="147.434" height="56" fill="#006e9b"/>
+<text x="1154.43" y="279" fill="#102b43" font-size="33" font-weight="600" text-anchor="start">4.27 GiB</text>
+<path d="M0,72 L1600,72" fill="none" stroke="#cedae1" stroke-width="2"/>
+</svg>

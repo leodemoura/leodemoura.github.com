@@ -1,0 +1,18 @@
+<svg viewBox="0 0 1600 388" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Compiler correctness for the kernel’s imperative language</title>
+<rect x="36" y="20" width="520" height="84" fill="#e5f3f9"/>
+<text x="296" y="73" fill="#006e9b" font-size="38" font-weight="600" text-anchor="middle">Imperative program</text>
+<rect x="1044" y="20" width="520" height="84" fill="#e5f3f9"/>
+<text x="1304" y="73" fill="#006e9b" font-size="38" font-weight="600" text-anchor="middle">Generated assembly</text>
+<path d="M570,62 L1030,62" fill="none" stroke="#006e9b" stroke-width="3"/>
+<path d="M1015,52 l15,10 -15,10" fill="none" stroke="#006e9b" stroke-width="3"/>
+<text x="800" y="42" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Compiler</text>
+<path d="M296,116 V266 m-10,-15 l10,15 10,-15" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="36" y="280" width="520" height="84" fill="#e5f5f0"/>
+<text x="296" y="333" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Output bytes and exit code</text>
+<path d="M1304,116 V266 m-10,-15 l10,15 10,-15" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1044" y="280" width="520" height="84" fill="#e5f5f0"/>
+<text x="1304" y="333" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Output bytes and exit code</text>
+<text x="320" y="202" fill="#102b43" font-size="32" font-weight="500" text-anchor="start">Reference interpreter</text>
+<text x="1280" y="202" fill="#102b43" font-size="32" font-weight="500" text-anchor="end">Kraken’s instruction semantics</text>
+<text x="800" y="341" fill="#007568" font-size="63" font-weight="600" text-anchor="middle">=</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1600 338" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Proposed call interface and proof obligations</title>
+<rect x="0" y="60" width="373" height="128" fill="#f0f4f6"/>
+<text x="186.5" y="118" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Input</text>
+<text x="186.5" y="160" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Byte arrays</text>
+<path d="M386,124 L548,124" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M533,114 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="560" y="60" width="457" height="128" fill="#e5f3f9"/>
+<text x="788.5" y="118" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Imperative program</text>
+<text x="788.5" y="160" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Loads, stores, arithmetic</text>
+<path d="M1031,124 L1162,124" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1147,114 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1176" y="60" width="424" height="128" fill="#f0f4f6"/>
+<text x="1388" y="118" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Output</text>
+<text x="1388" y="160" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Boolean and exit code</text>
+<path d="M0,241 L1600,241" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="236" y="306" fill="#007568" font-size="37" font-weight="600" text-anchor="middle">Memory safety</text>
+<text x="790" y="306" fill="#007568" font-size="37" font-weight="600" text-anchor="middle">Termination</text>
+<text x="1390" y="306" fill="#007568" font-size="37" font-weight="600" text-anchor="middle">Determinism</text>
+</svg>

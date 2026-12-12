@@ -1,0 +1,105 @@
+@import url("fonts/source-sans-3.css");
+
+:root {
+  --ink: #102b43;
+  --blue: #006e9b;
+  --muted: #495f70;
+  --rule: #cedae1;
+  --paper: #fff;
+  --code-bg: #f2f6f8;
+  --verso-code-font-family: 'SF Mono', Menlo, Monaco, Consolas, monospace;
+}
+.reveal {
+  font: 400 min(3.8vh, 2.1375vw)/1.32 'Source Sans 3', sans-serif;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.reveal .slides section {
+  --verso-code-keyword-color: #85462c;
+  --verso-code-const-color: #006296;
+  --verso-code-var-color: var(--ink);
+  --verso-code-color: var(--ink);
+  --verso-code-font-family: 'SF Mono', Menlo, Monaco, Consolas, monospace;
+  --verso-info-indicator-color: var(--blue);
+  --verso-code-keyword-weight: 600;
+  width: 100vw;
+  height: 100vh;
+  padding: 3.1vh 4.3vw;
+  box-sizing: border-box;
+  text-align: left;
+}
+.reveal h2 {
+  margin: 2.5vh 0 0;
+  font: 600 1.59em/1.09 'Source Sans 3', sans-serif;
+  text-transform: none;
+  letter-spacing: -.022em;
+  color: var(--ink);
+}
+.reveal p { margin: 0; line-height: 1.32; }
+.reveal strong { font-weight: 600; color: var(--blue); }
+.reveal a { font-weight: 600; color: var(--blue); }
+.reveal a:hover { text-decoration: underline; color: var(--ink); }
+.reveal .controls, .reveal .progress { display: none !important; }
+
+.reveal code {
+  font-family: var(--verso-code-font-family);
+  font-size: .86em;
+  color: #005982;
+}
+.reveal .slides .slide-body pre,
+.reveal .slides code.hl.lean.block {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  padding: .65em 1em;
+  margin: 0;
+  border: 0;
+  border-left: .2em solid var(--blue);
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--code-bg);
+  font-family: var(--verso-code-font-family);
+  font-size: .71em;
+  line-height: 1.4;
+  white-space: pre;
+  color: var(--ink);
+}
+.reveal .hl.lean .var { font-style: normal; }
+.reveal .hl.lean .token:hover { background: none; }
+.reveal .slides section table {
+  font-size: .96em;
+  line-height: 1.28;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+.reveal .slides section table :is(th,td) {
+  vertical-align: middle;
+  text-align: left;
+  padding: .49em .78em .49em 0;
+  border: none;
+  border-bottom: 2px solid var(--rule);
+}
+.reveal .slides section table th {
+  color: var(--muted);
+  font-size: .83em;
+  font-weight: 600;
+  border-bottom-color: #859ba7;
+}
+.reveal .slides section table td:first-child { font-weight: 600; width: 27%; }
+.reveal .slides section table :is(td,th):last-child { padding-right: 0; }
+.reveal .slides section table.numbers td:first-child { width: 50%; font-weight: 400; }
+.reveal .slides section table.numbers :is(td,th):not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+.reveal .slides section table.numbers td:last-child { color: var(--blue); font-weight: 600; }
+.reveal .slides section table p { margin: 0; line-height: 1.25; }
+.reveal .slides section[data-state=software] table { font-size: .88em; }
+.reveal .slides section[data-state=software] table :is(td,th):last-child {
+  text-align: right;
+  white-space: nowrap;
+  color: var(--blue);
+  font-weight: 600;
+}

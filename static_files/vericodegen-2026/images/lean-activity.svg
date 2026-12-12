@@ -1,0 +1,45 @@
+<svg viewBox="0 0 1600 558" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Developers pushing to public Lean repositories per quarter</title>
+<path d="M95,430 L1590,430" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="82" y="440" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">0</text>
+<path d="M95,314 L1590,314" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="82" y="324" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">2,000</text>
+<path d="M95,198 L1590,198" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="82" y="208" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">4,000</text>
+<path d="M95,82 L1590,82" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="82" y="92" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">6,000</text>
+<rect x="121" y="400.246" width="102" height="29.754" fill="#86adbf"/>
+<text x="172" y="387.246" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">513</text>
+<text x="172" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q1</text>
+<rect x="270" y="400.246" width="102" height="29.754" fill="#006e9b"/>
+<text x="321" y="387.246" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">513</text>
+<text x="321" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q2</text>
+<rect x="419" y="396.244" width="102" height="33.756" fill="#86adbf"/>
+<text x="470" y="383.244" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">582</text>
+<text x="470" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q3</text>
+<rect x="568" y="384.354" width="102" height="45.646" fill="#86adbf"/>
+<text x="619" y="371.354" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">787</text>
+<text x="619" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q4</text>
+<rect x="717" y="379.424" width="102" height="50.576" fill="#86adbf"/>
+<text x="768" y="366.424" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">872</text>
+<text x="768" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q1</text>
+<rect x="866" y="373.914" width="102" height="56.086" fill="#006e9b"/>
+<text x="917" y="360.914" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">967</text>
+<text x="917" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q2</text>
+<rect x="1015" y="342.71" width="102" height="87.29" fill="#86adbf"/>
+<text x="1066" y="329.71" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">1,505</text>
+<text x="1066" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q3</text>
+<rect x="1164" y="305.764" width="102" height="124.236" fill="#86adbf"/>
+<text x="1215" y="292.764" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">2,142</text>
+<text x="1215" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q4</text>
+<rect x="1313" y="215.864" width="102" height="214.136" fill="#86adbf"/>
+<text x="1364" y="202.864" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">3,692</text>
+<text x="1364" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q1</text>
+<rect x="1462" y="45.054" width="102" height="384.946" fill="#006e9b"/>
+<text x="1513" y="32.054" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">6,637</text>
+<text x="1513" y="473" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">Q2</text>
+<text x="395" y="528" fill="#102b43" font-size="33" font-weight="600" text-anchor="middle">2024</text>
+<text x="991" y="528" fill="#102b43" font-size="33" font-weight="600" text-anchor="middle">2025</text>
+<text x="1438" y="528" fill="#102b43" font-size="33" font-weight="600" text-anchor="middle">2026</text>
+<path d="M693,443 L693,532" fill="none" stroke="#cedae1" stroke-width="2"/>
+<path d="M1289,443 L1289,532" fill="none" stroke="#cedae1" stroke-width="2"/>
+</svg>

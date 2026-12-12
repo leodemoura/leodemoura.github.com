@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1600 430" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Kernel evaluation of a closed interpreter call</title>
+<rect x="0" y="173" width="388" height="84" fill="#f0f4f6"/>
+<text x="194" y="226" fill="#102b43" font-size="31" font-weight="600" text-anchor="middle">interp fuel prog input</text>
+<path d="M388,215 H474 M474,75 V355" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1198,75 V355" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M474,75 L545,75" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M530,65 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="557" y="11" width="560" height="128" fill="#f0f4f6"/>
+<text x="837" y="69" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Reference interpreter</text>
+<text x="837" y="111" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Ordinary kernel reduction</text>
+<path d="M1117,75 H1198" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M474,215 L545,215" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M530,205 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="557" y="151" width="560" height="128" fill="#e5f3f9"/>
+<text x="837" y="209" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Verified bytecode interpreter</text>
+<text x="837" y="251" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Implemented in Lean</text>
+<path d="M1117,215 H1198" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M474,355 L545,355" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M530,345 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="557" y="291" width="560" height="128" fill="#e5f3f9"/>
+<text x="837" y="349" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Verified compiler</text>
+<text x="837" y="391" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Native execution of generated assembly</text>
+<path d="M1117,355 H1198" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1198,215 L1262,215" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1247,205 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1274" y="151" width="326" height="128" fill="#e5f5f0"/>
+<text x="1437" y="209" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Same result</text>
+<text x="1437" y="251" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Boolean and exit code</text>
+</svg>

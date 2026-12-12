@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1600 371" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>A module graph with shared imports</title>
+<rect x="10" y="119" width="363" height="128" fill="#f0f4f6"/>
+<text x="191.5" y="177" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Module A</text>
+<text x="191.5" y="219" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Shared definitions</text>
+<path d="M373,183 H460 V83" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M460,83 L584,83" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M569,73 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="597" y="19" width="406" height="128" fill="#e5f3f9"/>
+<text x="800" y="77" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Module B</text>
+<text x="800" y="119" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Imports A</text>
+<path d="M1003,83 H1140 V183" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M373,183 H460 V281" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M460,281 L584,281" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M569,271 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="597" y="217" width="406" height="128" fill="#e5f3f9"/>
+<text x="800" y="275" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Module C</text>
+<text x="800" y="317" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Imports A</text>
+<path d="M1003,281 H1140 V183" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1140,183 L1214,183" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1199,173 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1227" y="119" width="363" height="128" fill="#f0f4f6"/>
+<text x="1408.5" y="177" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Module D</text>
+<text x="1408.5" y="219" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Imports B and C</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1600 375" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>SMT-COMP 2026, solved out of 2,540</title>
+<text x="365" y="33" fill="#495f70" font-size="29" font-weight="600" text-anchor="start">Problems solved out of 2,540</text>
+<text x="0" y="119" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Bitwuzla</text>
+<rect x="365" y="86" width="1040" height="44" fill="#f0f4f6"/>
+<rect x="365" y="86" width="1013.39" height="44" fill="#819bac"/>
+<text x="1550" y="120" fill="#102b43" font-size="36" font-weight="600" text-anchor="end">2,475</text>
+<text x="0" y="222" fill="#006e9b" font-size="36" font-weight="600" text-anchor="start">bv_decide</text>
+<rect x="365" y="189" width="1040" height="44" fill="#f0f4f6"/>
+<rect x="365" y="189" width="983.087" height="44" fill="#006e9b"/>
+<text x="1550" y="223" fill="#102b43" font-size="36" font-weight="600" text-anchor="end">2,401</text>
+<text x="0" y="325" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">cvc5</text>
+<rect x="365" y="292" width="1040" height="44" fill="#f0f4f6"/>
+<rect x="365" y="292" width="972.441" height="44" fill="#819bac"/>
+<text x="1550" y="326" fill="#102b43" font-size="36" font-weight="600" text-anchor="end">2,375</text>
+</svg>

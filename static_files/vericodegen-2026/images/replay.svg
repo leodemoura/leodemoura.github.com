@@ -1,0 +1,21 @@
+<svg viewBox="0 0 1600 370" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>SAT search and certificate replay</title>
+<rect x="0" y="181" width="297" height="84" fill="#f0f4f6"/>
+<text x="148.5" y="234" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Formula</text>
+<path d="M297,223 H365 V114" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M365,114 L419,114" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M404,104 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="432" y="50" width="360" height="128" fill="#f0f4f6"/>
+<text x="612" y="108" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">SAT solver</text>
+<text x="612" y="150" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Proof search</text>
+<path d="M803,114 L1007,114" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M992,104 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<text x="904" y="74" fill="#495f70" font-size="29" font-weight="600" text-anchor="middle">LRAT</text>
+<path d="M365,223 V300 H1194 V184 m-11,16 l11,-16 11,16" fill="none" stroke="#006e9b" stroke-width="3"/>
+<text x="763" y="347" fill="#006e9b" font-size="30" font-weight="600" text-anchor="middle">Original formula</text>
+<rect x="1022" y="50" width="344" height="128" fill="#e5f3f9"/>
+<text x="1194" y="108" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Checker</text>
+<text x="1194" y="150" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Verified in Lean</text>
+<path d="M1383,114 L1467,114" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1452,104 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<text x="1481" y="125" fill="#007568" font-size="34" font-weight="600" text-anchor="start">UNSAT</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1600 510" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Elapsed time by number of sequential conditionals</title>
+<path d="M112,410 L1570,410" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="94" y="419" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">10 ms</text>
+<path d="M112,292 L1570,292" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="94" y="301" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">100 ms</text>
+<path d="M112,174 L1570,174" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="94" y="183" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">1 s</text>
+<path d="M112,56 L1570,56" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="94" y="65" fill="#495f70" font-size="27" font-weight="500" text-anchor="end">10 s</text>
+<text x="279" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">4</text>
+<text x="443" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">8</text>
+<text x="607" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">12</text>
+<text x="771" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">16</text>
+<text x="935" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">20</text>
+<text x="1099" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">24</text>
+<text x="1263" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">28</text>
+<text x="1427" y="448" fill="#495f70" font-size="28" font-weight="500" text-anchor="middle">32</text>
+<text x="840" y="498" fill="#102b43" font-size="30" font-weight="600" text-anchor="middle">Sequential conditionals</text>
+<rect x="954" y="59" width="501" height="148" fill="#fff"/>
+<path d="M279,287.584 L361,217.73 L443,142.308 L525,65.4994" fill="none" stroke="#102b43" stroke-width="5"/>
+<circle cx="279" cy="287.584" r="8" fill="#102b43"/>
+<circle cx="361" cy="217.73" r="8" fill="#102b43"/>
+<circle cx="443" cy="142.308" r="8" fill="#102b43"/>
+<circle cx="525" cy="65.4994" r="8" fill="#102b43"/>
+<path d="M977,80 L1042,80" fill="none" stroke="#102b43" stroke-width="5"/>
+<text x="1064" y="89" fill="#102b43" font-size="30" font-weight="600" text-anchor="start">Original, no sharing</text>
+<path d="M279,347.285 L361,280.565 L443,193.016 L525,100.763" fill="none" stroke="#ac501b" stroke-width="5"/>
+<circle cx="279" cy="347.285" r="8" fill="#ac501b"/>
+<circle cx="361" cy="280.565" r="8" fill="#ac501b"/>
+<circle cx="443" cy="193.016" r="8" fill="#ac501b"/>
+<circle cx="525" cy="100.763" r="8" fill="#ac501b"/>
+<path d="M977,129 L1042,129" fill="none" stroke="#ac501b" stroke-width="5"/>
+<text x="1064" y="138" fill="#ac501b" font-size="30" font-weight="600" text-anchor="start">Original with +jp</text>
+<path d="M279,355.437 L443,337.692 L607,321.714 L771,311.764 L1099,293.561 L1427,279.349" fill="none" stroke="#006e9b" stroke-width="5"/>
+<circle cx="279" cy="355.437" r="8" fill="#006e9b"/>
+<circle cx="443" cy="337.692" r="8" fill="#006e9b"/>
+<circle cx="607" cy="321.714" r="8" fill="#006e9b"/>
+<circle cx="771" cy="311.764" r="8" fill="#006e9b"/>
+<circle cx="1099" cy="293.561" r="8" fill="#006e9b"/>
+<circle cx="1427" cy="279.349" r="8" fill="#006e9b"/>
+<path d="M977,178 L1042,178" fill="none" stroke="#006e9b" stroke-width="5"/>
+<text x="1064" y="187" fill="#006e9b" font-size="30" font-weight="600" text-anchor="start">Revised vcgen +jp with lia</text>
+<text x="511" y="47.4994" fill="#102b43" font-size="30" font-weight="600" text-anchor="end">8.3 s</text>
+<text x="548" y="112.763" fill="#ac501b" font-size="30" font-weight="600" text-anchor="start">4.2 s</text>
+<text x="607" y="300.714" fill="#006e9b" font-size="30" font-weight="600" text-anchor="middle">56 ms</text>
+<text x="1427" y="258.349" fill="#006e9b" font-size="30" font-weight="600" text-anchor="middle">128 ms</text>
+</svg>

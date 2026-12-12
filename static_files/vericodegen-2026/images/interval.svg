@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1600 180" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>The increment is between 1 and 2 in either branch</title>
+<text x="205" y="54" fill="#006e9b" font-size="37" font-weight="600" text-anchor="middle">y = x + 1</text>
+<text x="205" y="149" fill="#006e9b" font-size="37" font-weight="600" text-anchor="middle">y = x + 2</text>
+<path d="M335,43 L572,92 L335,138" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M572,92 L708,92" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M693,82 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<text x="910" y="103" fill="#007568" font-size="39" font-weight="600" text-anchor="middle">1 ≤ y − x ≤ 2</text>
+<path d="M1198,92 L1520,92" fill="none" stroke="#007568" stroke-width="9"/>
+<circle cx="1198" cy="92" r="13" fill="#007568"/>
+<text x="1198" y="148" fill="#102b43" font-size="33" font-weight="600" text-anchor="middle">1</text>
+<circle cx="1520" cy="92" r="13" fill="#007568"/>
+<text x="1520" y="148" fill="#102b43" font-size="33" font-weight="600" text-anchor="middle">2</text>
+</svg>

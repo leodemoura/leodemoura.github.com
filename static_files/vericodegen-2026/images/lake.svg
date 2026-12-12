@@ -1,0 +1,11 @@
+<svg viewBox="0 0 1600 392" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Elapsed build time for the classification of finite simple groups</title>
+<text x="0" y="48" fill="#102b43" font-size="38" font-weight="600" text-anchor="start">Classification of Finite Simple Groups (CFSG)</text>
+<text x="1600" y="48" fill="#006e9b" font-size="38" font-weight="600" text-anchor="end">39% less build time</text>
+<path d="M0,84 L1600,84" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="0" y="179" fill="#102b43" font-size="40" font-weight="600" text-anchor="start">Before</text>
+<rect x="192" y="127" width="1110" height="76" fill="#819bac"/>
+<text x="1332" y="181" fill="#102b43" font-size="44" font-weight="600" text-anchor="start">38 minutes</text>
+<text x="0" y="317" fill="#102b43" font-size="40" font-weight="600" text-anchor="start">After</text>
+<rect x="192" y="265" width="678.225" height="76" fill="#006e9b"/>
+<text x="900.225" y="319" fill="#102b43" font-size="44" font-weight="600" text-anchor="start">23 minutes</text>
+</svg>

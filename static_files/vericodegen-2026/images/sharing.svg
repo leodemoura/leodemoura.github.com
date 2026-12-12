@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1600 347" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Sharing an equality graph among verification conditions</title>
+<rect x="0" y="109" width="404" height="128" fill="#f0f4f6"/>
+<text x="202" y="167" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Shared hypotheses</text>
+<text x="202" y="209" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Address and size bounds</text>
+<path d="M422,173 L541,173" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M526,163 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="558" y="109" width="455" height="128" fill="#e5f3f9"/>
+<text x="785.5" y="167" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">One equality graph</text>
+<text x="785.5" y="209" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Reused by the solver</text>
+<path d="M1013,173 H1110 V65" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1110,65 L1215,65" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1200,55 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1230" y="23" width="370" height="84" fill="#f0f4f6"/>
+<text x="1415" y="76" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Load at p</text>
+<path d="M1013,173 H1110 V174" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1110,174 L1215,174" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1200,164 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1230" y="132" width="370" height="84" fill="#f0f4f6"/>
+<text x="1415" y="185" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Load at p + 4</text>
+<path d="M1013,173 H1110 V283" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1110,283 L1215,283" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1200,273 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1230" y="241" width="370" height="84" fill="#f0f4f6"/>
+<text x="1415" y="294" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Load at p + 8</text>
+</svg>

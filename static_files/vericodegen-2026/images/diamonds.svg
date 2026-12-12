@@ -1,0 +1,52 @@
+<svg viewBox="0 0 1600 443" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Three conditionals with and without shared continuations</title>
+<text x="370" y="44" fill="#102b43" font-size="36" font-weight="600" text-anchor="middle">Unfold at every branch</text>
+<text x="1210" y="44" fill="#006e9b" font-size="36" font-weight="600" text-anchor="middle">Share each join point</text>
+<path d="M800,0 L800,443" fill="none" stroke="#cedae1" stroke-width="2"/>
+<path d="M64,220 L260,146" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M64,220 L260,294" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="64" cy="220" r="11" fill="#102b43"/>
+<path d="M260,146 L456,109" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M260,146 L456,183" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="260" cy="146" r="11" fill="#102b43"/>
+<path d="M260,294 L456,257" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M260,294 L456,331" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="260" cy="294" r="11" fill="#102b43"/>
+<path d="M456,109 L652,90.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M456,109 L652,127.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="456" cy="109" r="11" fill="#102b43"/>
+<path d="M456,183 L652,164.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M456,183 L652,201.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="456" cy="183" r="11" fill="#102b43"/>
+<path d="M456,257 L652,238.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M456,257 L652,275.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="456" cy="257" r="11" fill="#102b43"/>
+<path d="M456,331 L652,312.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<path d="M456,331 L652,349.5" fill="none" stroke="#89a1af" stroke-width="4"/>
+<circle cx="456" cy="331" r="11" fill="#102b43"/>
+<circle cx="652" cy="90.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="127.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="164.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="201.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="238.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="275.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="312.5" r="11" fill="#ac501b"/>
+<circle cx="652" cy="349.5" r="11" fill="#ac501b"/>
+<path d="M880,220 l108,-90 108,90" fill="none" stroke="#006e9b" stroke-width="4"/>
+<circle cx="988" cy="130" r="10" fill="#006e9b"/>
+<path d="M880,220 l108,90 108,-90" fill="none" stroke="#006e9b" stroke-width="4"/>
+<circle cx="988" cy="310" r="10" fill="#006e9b"/>
+<circle cx="880" cy="220" r="12" fill="#102b43"/>
+<path d="M1096,220 l108,-90 108,90" fill="none" stroke="#006e9b" stroke-width="4"/>
+<circle cx="1204" cy="130" r="10" fill="#006e9b"/>
+<path d="M1096,220 l108,90 108,-90" fill="none" stroke="#006e9b" stroke-width="4"/>
+<circle cx="1204" cy="310" r="10" fill="#006e9b"/>
+<circle cx="1096" cy="220" r="12" fill="#102b43"/>
+<path d="M1312,220 l108,-90 108,90" fill="none" stroke="#006e9b" stroke-width="4"/>
+<circle cx="1420" cy="130" r="10" fill="#006e9b"/>
+<path d="M1312,220 l108,90 108,-90" fill="none" stroke="#006e9b" stroke-width="4"/>
+<circle cx="1420" cy="310" r="10" fill="#006e9b"/>
+<circle cx="1312" cy="220" r="12" fill="#102b43"/>
+<circle cx="1528" cy="220" r="13" fill="#007568"/>
+<text x="368" y="425" fill="#ac501b" font-size="32" font-weight="600" text-anchor="middle">8 copies of the continuation</text>
+<text x="1210" y="425" fill="#007568" font-size="32" font-weight="600" text-anchor="middle">1 copy of the continuation</text>
+</svg>

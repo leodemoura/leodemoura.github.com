@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1600 332" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Reviewing a theorem with Comparator</title>
+<rect x="0" y="16" width="458" height="128" fill="#e5f3f9"/>
+<text x="229" y="74" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Challenge.lean</text>
+<text x="229" y="116" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Reviewed statement</text>
+<rect x="0" y="185" width="458" height="128" fill="#f0f4f6"/>
+<text x="229" y="243" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Solution</text>
+<text x="229" y="285" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Proof and dependencies</text>
+<path d="M475,80 L633,80" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M618,70 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M475,249 L633,249" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M618,239 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M551,249 V80" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="650" y="16" width="475" height="128" fill="#f0f4f6"/>
+<text x="887.5" y="74" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Comparator</text>
+<text x="887.5" y="116" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Match statements and axioms</text>
+<rect x="650" y="185" width="475" height="128" fill="#f0f4f6"/>
+<text x="887.5" y="243" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Independent kernels</text>
+<text x="887.5" y="285" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Check exported declarations</text>
+<path d="M1125,80 H1208 V165" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1125,249 H1208 V165" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1208,165 L1282,165" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1267,155 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1295" y="101" width="305" height="128" fill="#e5f5f0"/>
+<text x="1447.5" y="159" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Both checks</text>
+<text x="1447.5" y="201" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">must pass</text>
+</svg>

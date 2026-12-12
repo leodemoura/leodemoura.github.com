@@ -1,0 +1,20 @@
+<svg viewBox="0 0 1600 334" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Scope of AlphaProof Code</title>
+<rect x="0" y="28" width="510" height="128" fill="#f0f4f6"/>
+<text x="255" y="86" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">AArch64 semantics</text>
+<text x="255" y="128" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Trusted machine model</text>
+<rect x="0" y="187" width="510" height="128" fill="#f0f4f6"/>
+<text x="255" y="245" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Dalek and SPQR</text>
+<text x="255" y="287" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Assumed correct</text>
+<path d="M510,92 H580 V170" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M510,251 H580 V170" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M580,170 L659,170" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M644,160 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="670" y="106" width="402" height="128" fill="#e5f3f9"/>
+<text x="871" y="164" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Compiled libsignal</text>
+<text x="871" y="206" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">AArch64 code</text>
+<path d="M1084,170 L1175,170" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1160,160 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1188" y="106" width="412" height="128" fill="#e5f5f0"/>
+<text x="1394" y="164" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Security properties</text>
+<text x="1394" y="206" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Reviewed specifications</text>
+</svg>

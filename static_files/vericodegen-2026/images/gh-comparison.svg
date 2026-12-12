@@ -1,0 +1,36 @@
+<svg viewBox="0 0 1600 450" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>GitHub developers in the US, second quarter</title>
+<text x="0" y="132" fill="#006e9b" font-size="36" font-weight="600" text-anchor="start">Lean</text>
+<path d="M0,169 L1600,169" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="0" y="222" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Coq</text>
+<path d="M0,259 L1600,259" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="0" y="312" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Agda</text>
+<path d="M0,349 L1600,349" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="0" y="402" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Isabelle</text>
+<path d="M0,439 L1600,439" fill="none" stroke="#cedae1" stroke-width="2"/>
+<text x="215" y="43" fill="#495f70" font-size="33" font-weight="600" text-anchor="start">Q2 2024</text>
+<rect x="215" y="104" width="48.1261" height="30" fill="#006e9b"/>
+<text x="277.126" y="132" fill="#006e9b" font-size="35" font-weight="600" text-anchor="start">398</text>
+<rect x="215" y="194" width="58.2834" height="30" fill="#7996a9"/>
+<text x="287.283" y="222" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">482</text>
+<rect x="215" y="284" width="16.8079" height="30" fill="#7996a9"/>
+<text x="245.808" y="312" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">139</text>
+<rect x="215" y="374" width="20.0727" height="30" fill="#7996a9"/>
+<text x="249.073" y="402" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">166</text>
+<text x="685" y="43" fill="#495f70" font-size="33" font-weight="600" text-anchor="start">Q2 2025</text>
+<rect x="685" y="104" width="79.6862" height="30" fill="#006e9b"/>
+<text x="778.686" y="132" fill="#006e9b" font-size="35" font-weight="600" text-anchor="start">659</text>
+<rect x="685" y="194" width="50.4236" height="30" fill="#7996a9"/>
+<text x="749.424" y="222" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">417</text>
+<rect x="685" y="284" width="19.589" height="30" fill="#7996a9"/>
+<text x="718.589" y="312" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">162</text>
+<rect x="685" y="374" width="18.138" height="30" fill="#7996a9"/>
+<text x="717.138" y="402" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">150</text>
+<text x="1155" y="43" fill="#495f70" font-size="33" font-weight="600" text-anchor="start">Q2 2026</text>
+<rect x="1155" y="104" width="326" height="30" fill="#006e9b"/>
+<text x="1495" y="132" fill="#006e9b" font-size="35" font-weight="600" text-anchor="start">2,696</text>
+<text x="1155" y="222" fill="#495f70" font-size="30" font-weight="400" text-anchor="start">No entry</text>
+<rect x="1155" y="284" width="98.9125" height="30" fill="#7996a9"/>
+<text x="1267.91" y="312" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">818</text>
+<rect x="1155" y="374" width="24.7886" height="30" fill="#7996a9"/>
+<text x="1193.79" y="402" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">205</text>
+</svg>

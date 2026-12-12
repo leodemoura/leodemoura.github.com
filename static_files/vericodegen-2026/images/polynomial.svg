@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1600 321" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Both sides have identical coefficients in ascending order</title>
+<text x="177" y="98" fill="#102b43" font-size="43" font-weight="600" text-anchor="middle">(x + 1)²</text>
+<path d="M356,86 L518,86" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M503,76 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="530" y="44" width="393" height="84" fill="#e5f3f9"/>
+<text x="726.5" y="97" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Normalize</text>
+<path d="M943,86 L1100,86" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1085,76 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1120" y="41" width="139" height="90" fill="#e5f5f0"/>
+<text x="1190" y="100" fill="#007568" font-size="43" font-weight="600" text-anchor="middle">1</text>
+<rect x="1267" y="41" width="139" height="90" fill="#e5f5f0"/>
+<text x="1337" y="100" fill="#007568" font-size="43" font-weight="600" text-anchor="middle">2</text>
+<rect x="1414" y="41" width="139" height="90" fill="#e5f5f0"/>
+<text x="1484" y="100" fill="#007568" font-size="43" font-weight="600" text-anchor="middle">1</text>
+<text x="177" y="242" fill="#102b43" font-size="43" font-weight="600" text-anchor="middle">x² + 2x + 1</text>
+<path d="M356,230 L518,230" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M503,220 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="530" y="188" width="393" height="84" fill="#e5f3f9"/>
+<text x="726.5" y="241" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Normalize</text>
+<path d="M943,230 L1100,230" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1085,220 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1120" y="185" width="139" height="90" fill="#e5f5f0"/>
+<text x="1190" y="244" fill="#007568" font-size="43" font-weight="600" text-anchor="middle">1</text>
+<rect x="1267" y="185" width="139" height="90" fill="#e5f5f0"/>
+<text x="1337" y="244" fill="#007568" font-size="43" font-weight="600" text-anchor="middle">2</text>
+<rect x="1414" y="185" width="139" height="90" fill="#e5f5f0"/>
+<text x="1484" y="244" fill="#007568" font-size="43" font-weight="600" text-anchor="middle">1</text>
+</svg>

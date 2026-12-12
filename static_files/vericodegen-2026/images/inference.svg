@@ -1,0 +1,9 @@
+<svg viewBox="0 0 1600 263" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Type class inference for a sum of 80 terms</title>
+<text x="230" y="39" fill="#495f70" font-size="29" font-weight="600" text-anchor="start">Type class inference for a sum of 80 terms</text>
+<text x="0" y="116" fill="#102b43" font-size="33" font-weight="500" text-anchor="start">Before</text>
+<rect x="230" y="83" width="1170" height="44" fill="#7592a7"/>
+<text x="1419" y="117" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">2,950 ms</text>
+<text x="0" y="196" fill="#102b43" font-size="33" font-weight="500" text-anchor="start">After</text>
+<rect x="230" y="163" width="25.7797" height="44" fill="#006e9b"/>
+<text x="274.78" y="197" fill="#102b43" font-size="35" font-weight="600" text-anchor="start">65 ms</text>
+</svg>

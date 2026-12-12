@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1600 357" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Source code and documentation inform the Lean model used by Project C2</title>
+<rect x="0" y="32" width="237" height="84" fill="#f0f4f6"/>
+<text x="118.5" y="85" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Code</text>
+<path d="M246,74 H267 V108" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M267,108 L294,108" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M279,98 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="0" y="150" width="237" height="84" fill="#f0f4f6"/>
+<text x="118.5" y="203" fill="#102b43" font-size="30" font-weight="600" text-anchor="middle">Documentation</text>
+<path d="M246,192 H267 V158" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M267,158 L294,158" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M279,148 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="306" y="69" width="283" height="128" fill="#e5f3f9"/>
+<text x="447.5" y="127" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Lean model</text>
+<text x="447.5" y="169" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Inferred properties</text>
+<text x="774" y="112" fill="#006e9b" font-size="29" font-weight="600" text-anchor="middle">Bounded model checking</text>
+<path d="M601,133 L947,133" fill="none" stroke="#006e9b" stroke-width="3"/>
+<path d="M932,123 l15,10 -15,10" fill="none" stroke="#006e9b" stroke-width="3"/>
+<rect x="959" y="69" width="301" height="128" fill="#f0f4f6"/>
+<text x="1109.5" y="127" fill="#102b43" font-size="33" font-weight="600" text-anchor="middle">Counterexample</text>
+<text x="1109.5" y="169" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Check against the code</text>
+<path d="M1272,133 L1314,133" fill="none" stroke="#007568" stroke-width="3"/>
+<path d="M1299,123 l15,10 -15,10" fill="none" stroke="#007568" stroke-width="3"/>
+<rect x="1326" y="69" width="274" height="128" fill="#e5f5f0"/>
+<text x="1463" y="127" fill="#007568" font-size="32" font-weight="600" text-anchor="middle">Confirmed bug</text>
+<text x="1463" y="169" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">A test reproduces it</text>
+<path d="M1110,209 V270 H448 V209 m-10,15 l10,-15 10,15" fill="none" stroke="#006e9b" stroke-width="3"/>
+<text x="779" y="318" fill="#006e9b" font-size="31" font-weight="600" text-anchor="middle">If the model is wrong, the agent refines it and checks again.</text>
+</svg>

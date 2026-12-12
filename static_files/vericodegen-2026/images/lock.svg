@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1600 234" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Verifying the Rust lock client in Lean</title>
+<rect x="0" y="58" width="325" height="128" fill="#f0f4f6"/>
+<text x="162.5" y="116" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Rust client</text>
+<text x="162.5" y="158" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Core lock operations</text>
+<text x="449" y="99" fill="#006e9b" font-size="32" font-weight="600" text-anchor="middle">Aeneas</text>
+<path d="M337,122 L561,122" fill="none" stroke="#006e9b" stroke-width="3"/>
+<path d="M546,112 l15,10 -15,10" fill="none" stroke="#006e9b" stroke-width="3"/>
+<rect x="573" y="58" width="340" height="128" fill="#e5f3f9"/>
+<text x="743" y="116" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Lean translation</text>
+<text x="743" y="158" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Implementation</text>
+<text x="1082" y="99" fill="#007568" font-size="32" font-weight="600" text-anchor="middle">Refinement proof</text>
+<path d="M925,122 L1239,122" fill="none" stroke="#007568" stroke-width="3"/>
+<path d="M1224,112 l15,10 -15,10" fill="none" stroke="#007568" stroke-width="3"/>
+<rect x="1251" y="58" width="349" height="128" fill="#e5f5f0"/>
+<text x="1425.5" y="116" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Veil model</text>
+<text x="1425.5" y="158" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Lock protocol</text>
+</svg>

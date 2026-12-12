@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1600 292" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Two ways to produce a kernel expression</title>
+<rect x="0" y="33" width="331" height="84" fill="#f0f4f6"/>
+<text x="165.5" y="86" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Surface syntax</text>
+<path d="M346,75 L436,75" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M421,65 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="452" y="33" width="372" height="84" fill="#f0f4f6"/>
+<text x="638" y="86" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Elaborate</text>
+<path d="M824,75 H900 V146" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="0" y="175" width="331" height="84" fill="#f0f4f6"/>
+<text x="165.5" y="228" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Explicit term</text>
+<path d="M346,217 L436,217" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M421,207 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="452" y="175" width="372" height="84" fill="#e5f3f9"/>
+<text x="638" y="228" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Read directly</text>
+<path d="M824,217 H900 V146" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M900,146 L976,146" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M961,136 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="990" y="104" width="211" height="84" fill="#f0f4f6"/>
+<text x="1095.5" y="157" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Expr</text>
+<path d="M1216,146 L1310,146" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1295,136 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1325" y="104" width="275" height="84" fill="#e5f5f0"/>
+<text x="1462.5" y="157" fill="#007568" font-size="34" font-weight="600" text-anchor="middle">Kernel</text>
+</svg>

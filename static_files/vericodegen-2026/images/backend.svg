@@ -1,0 +1,20 @@
+<svg viewBox="0 0 1600 262" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Proposed Lean compiler backend</title>
+<rect x="0" y="67" width="332.5" height="128" fill="#f0f4f6"/>
+<text x="166.25" y="125" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Imperative LCNF</text>
+<text x="166.25" y="167" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Lean compiler output</text>
+<path d="M347.5,131 L406.5,131" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M391.5,121 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="422.5" y="67" width="332.5" height="128" fill="#e5f3f9"/>
+<text x="588.75" y="125" fill="#006e9b" font-size="34" font-weight="600" text-anchor="middle">Intermediate code</text>
+<text x="588.75" y="167" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Optimization passes</text>
+<path d="M770,131 L829,131" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M814.0,121 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="845" y="67" width="332.5" height="128" fill="#f0f4f6"/>
+<text x="1011.25" y="125" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Target instructions</text>
+<text x="1011.25" y="167" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Register allocation</text>
+<path d="M1192.5,131 L1251.5,131" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1236.5,121 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1267.5" y="67" width="332.5" height="128" fill="#f0f4f6"/>
+<text x="1433.75" y="125" fill="#102b43" font-size="34" font-weight="600" text-anchor="middle">Machine code</text>
+<text x="1433.75" y="167" fill="#495f70" font-size="28" font-weight="400" text-anchor="middle">Runtime calls</text>
+</svg>

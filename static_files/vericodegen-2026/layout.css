@@ -1,0 +1,166 @@
+.slide-header {
+  display: flex;
+  align-items: center;
+  gap: 1.15em;
+  font-size: .70em;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1;
+}
+.reveal .slide-header img {
+  margin: 0;
+  height: 1.25em;
+  padding-right: 1.15em;
+  border-right: 2px solid var(--rule);
+}
+.slide-header .folio { margin-left: auto; }
+.reveal .slides .slide-body {
+  position: absolute;
+  inset: 19vh 4.3vw 10vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 2.6vh;
+}
+.reveal .slide-body > * { flex: none; }
+.reveal .slides .slide-footer {
+  position: absolute;
+  left: 4.3vw;
+  right: 4.3vw;
+  bottom: 2.8vh;
+  padding-top: 1.45vh;
+  font-size: .61em;
+  line-height: 1.25;
+  color: var(--muted);
+  border-top: 1.5px solid var(--rule);
+}
+.reveal .slides .slide-body svg[role=img] {
+  display: block;
+  margin: auto;
+  width: 100% !important;
+  max-height: 52vh;
+  height: auto;
+}
+.reveal .slides .slide-body:has(> :nth-child(4)) {
+  gap: 2vh;
+}
+.reveal .slides .slide-body:has(> :nth-child(4)) svg[role=img] {
+  max-height: 32vh;
+}
+.reveal .slides .slide-body:has(pre, :where(code.hl.lean.block)) > p:not(.wide-flow) svg[role=img] {
+  max-height: 33vh;
+}
+.reveal .slides .slide-body p:only-child svg[role=img] { max-height: 70vh; }
+.reveal .slides .slide-body .mathlib-history svg[role=img] { max-height: 63vh; }
+.reveal .slides .slide-body:has(> :nth-child(5)) { gap: 1.5vh; }
+.reveal .slides .slide-body:has(> :nth-child(5)) svg[role=img] { max-height: 26vh; }
+.reveal .slides section .slide-body:has(.wide-flow) { gap: 1.6vh; }
+.reveal .slides section .slide-body .wide-flow svg[role=img] {
+  max-height: 53vh;
+}
+.reveal .slides section[data-state=build] .slide-body:has(> :nth-child(4)):not(:has(> :nth-child(5))) svg[role=img] {
+  max-height: 39vh;
+}
+.reveal .slides section[data-state=automation] .slide-body:has(table.numbers) { gap: 1.25vh; }
+.reveal .slides section[data-state=automation] table.numbers :is(th,td) { padding-block: .23em; }
+.reveal .slides .slide-body > p > img {
+  display: block;
+  max-width: 100%;
+  max-height: 40vh;
+  margin: 0 auto;
+}
+.reveal .slides section[data-state=full-figure] {
+  padding: 0;
+  background: #101010;
+}
+.reveal .slides section[data-state=full-figure] h2 { display: none; }
+.reveal .slides section[data-state=full-figure] img {
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  margin: 0;
+}
+.reveal .slides .slide-body svg:has(animate) {
+  display: block;
+  height: 70vh;
+  margin: auto;
+}
+.reveal .slides .slide-body svg:has(animate) g[font-size="13.5"] { font-size: 17px; }
+.reveal .slides .slide-body svg:has(animate) g[font-size="13"] { font-size: 18px; }
+.reveal .slides .slide-body svg:has(animate) text[font-size="15.5"] { font-size: 19px; }
+.reveal .slides section[data-state=adoption] .slide-body:has(> :nth-child(3)) svg[role=img] {
+  max-height: 43vh;
+}
+.reveal .slides .slide-body .r-hstack {
+  display: grid !important;
+  grid-template-columns: 40% 57%;
+  gap: 3%;
+  align-items: center;
+}
+.reveal .slides .slide-body .r-hstack .r-vstack { display: grid; gap: .7em; }
+.reveal .slides .slide-body .r-hstack img { max-height: 64vh; width: 100%; margin: 0; }
+.reveal .slides .slide-body .r-hstack hr { display:none; }
+.reveal .slides .slide-body .project-credit { color: var(--muted); font-size: .84em; }
+.reveal .slides .slide-body blockquote {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 1.5vh 0;
+  padding: .1em .8em;
+  border-left: .13em solid var(--blue);
+  background: none;
+  box-shadow: none;
+  font-size: 1.26em;
+  font-weight: 500;
+  font-style: normal;
+  text-wrap: balance;
+}
+.reveal .slide-body ul { margin: 0; padding-left: 1.2em; line-height: 1.34; }
+.reveal .slide-body li + li { margin-top: .28em; }
+.reveal .slide-body li::marker { color: var(--blue); }
+.reveal .slides section[data-state=math] table { font-size: .90em; }
+.reveal .slides table.kernels :is(th,td):first-child { width: 16%; }
+.reveal .slides table.kernels :is(th,td):nth-child(2) { width: 19%; }
+.reveal .slides section[data-state=math] table td:first-child { width: 11%; }
+.reveal .slides section[data-state=math] table td:last-child { text-align: right; white-space: nowrap; }
+.reveal .slides section[data-state=math] table th:last-child { text-align: right; }
+.reveal .slides section[data-state=software] table.timing td:first-child { width: 24%; }
+.reveal .slides section[data-state=software] table.timing :is(td,th) { padding-block: .3em; }
+.reveal .display {
+  color: var(--blue);
+  font-size: 2.05em;
+  line-height: 1.06;
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+
+/* Title page */
+.reveal .slides section[data-state=title] {
+  padding: 8vh 6vw;
+  background: linear-gradient(90deg, #006e9b 0 1.1vw, #f4f8fa 1.1vw);
+}
+.reveal .slides section[data-state=title] .logo {
+  height: 8vh;
+  margin: 0;
+}
+.reveal .slides section[data-state=title] h2 {
+  font-size: 2.1em;
+  line-height: 1.12;
+  max-width: 14em;
+  text-wrap: balance;
+  margin: 10vh 0 8vh;
+  letter-spacing: -.02em;
+}
+.reveal .slides section[data-state=title] p {
+  font-size: .88em;
+  color: var(--muted);
+}
+.reveal .slides section[data-state=title] .speaker {
+  font-size: 1.18em;
+  margin-bottom: .2em;
+}
+.reveal .slides section[data-state=title] .event {
+  position: absolute;
+  left: 6vw;
+  bottom: 6vh;
+  font-size: .81em;
+}

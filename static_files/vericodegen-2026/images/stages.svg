@@ -1,0 +1,21 @@
+<svg viewBox="0 0 1600 470" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Source Sans 3, sans-serif"><title>Where large Lean projects spend time</title>
+<rect x="10" y="52" width="455" height="6" fill="#006e9b"/>
+<text x="10" y="132" fill="#006e9b" font-size="43" font-weight="600" text-anchor="start">Build and elaborate</text>
+<text x="10" y="196" fill="#102b43" font-size="34" font-weight="400" text-anchor="start">Lake and the elaborator</text>
+<text x="10" y="302" fill="#495f70" font-size="32" font-weight="400" text-anchor="start">Module imports</text>
+<text x="10" y="355" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Reuse declarations</text>
+<path d="M480,117 L540,117" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M525,107 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="565" y="52" width="455" height="6" fill="#006e9b"/>
+<text x="565" y="132" fill="#006e9b" font-size="43" font-weight="600" text-anchor="start">Construct proofs</text>
+<text x="565" y="196" fill="#102b43" font-size="34" font-weight="400" text-anchor="start">SymM and vcgen</text>
+<text x="565" y="302" fill="#495f70" font-size="32" font-weight="400" text-anchor="start">Repeated subgoals</text>
+<text x="565" y="355" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Share intermediate results</text>
+<path d="M1035,117 L1095,117" fill="none" stroke="#495f70" stroke-width="3"/>
+<path d="M1080,107 l15,10 -15,10" fill="none" stroke="#495f70" stroke-width="3"/>
+<rect x="1120" y="52" width="455" height="6" fill="#006e9b"/>
+<text x="1120" y="132" fill="#006e9b" font-size="43" font-weight="600" text-anchor="start">Check proofs</text>
+<text x="1120" y="196" fill="#102b43" font-size="34" font-weight="400" text-anchor="start">Kernels and interpreters</text>
+<text x="1120" y="302" fill="#495f70" font-size="32" font-weight="400" text-anchor="start">Large computations</text>
+<text x="1120" y="355" fill="#102b43" font-size="36" font-weight="600" text-anchor="start">Reduce the cost of replay</text>
+</svg>
